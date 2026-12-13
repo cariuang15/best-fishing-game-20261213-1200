@@ -1,3 +1,6 @@
+// Senja di Dermaga — Dusk at the Jetty: a three-minute sunset fishing game where deep casts
+// chase eight species up to the Lantern Leviathan, every catch is weighed, sold at the jetty
+// shop, and itemised in an end-of-day catch log. This entrypoint hands the static game in.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
